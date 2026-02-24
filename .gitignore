@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local config (WAJIB di-ignore)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# OS
+.DS_Store
+
+# NDK
+.externalNativeBuild/
+.cxx/
+
+# Others
+captures/
